@@ -21,7 +21,7 @@ const TMDB_API_KEY = "http://127.0.0.1:8000/api/movies/";
    ========================================================================== */
 
 /* ---------- 1. Config ---------- */
-const API_BASE_URL = "http://127.0.0.1:8000/api/movies/";
+const API_BASE_URL = "https://speed-movie-finder.onrender.com/api/movies/";
 const IMG_CARD = "https://image.tmdb.org/t/p/w342";
 const IMG_DETAIL = "https://image.tmdb.org/t/p/w500";
 const FAVORITES_KEY = "speedmoviefinder:favorites";
